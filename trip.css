@@ -1,0 +1,966 @@
+body{
+    font-family: "Trip Sans VF", "Trip Sans", Arial, sans-serif;
+    color: #002b11;
+}
+
+
+
+#sub-nav img{
+    height: 100px;
+    width: 180px;
+    margin-left: 80px;
+    
+}
+
+#nav {
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    width: 100%;
+    
+}
+
+#sub-nav ul li{
+    list-style: none;
+    
+
+}
+#sub-nav ul{
+    /* border:2px solid; */
+    color: #002b11;
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    width: 23%;
+    font-size: 15px;
+    position: absolute;
+    right: 560px;
+    top: 33px;
+    font-weight: bolder;
+    
+}
+#sub-nav{
+
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    width: 100%;
+    /* border: 2px solid; */
+}
+
+
+#sub-nav #frst{
+    display: flex;
+    justify-content: space-around;
+    
+    width: 5%;
+    color: #002b11;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", Arial, sans-serif;
+    position: absolute;
+    top: 30px;
+    left: 64em;
+    padding-top: 20px;
+    height: 20px;
+    font-weight: bolder;
+    
+}
+
+#sub-nav span button{
+    background-color: #002b11;
+    color: #fff;
+    font-size: medium;
+    border-radius: 50px;
+    padding: 9.5px 16px;
+    /* font-family: "Trip Sans VF", "Trip Sans", Arial, sans-serif; */
+    border: none;
+    position: absolute;
+    left: 70em;
+    top: 42px;
+    
+    
+}
+
+div h1{
+    display: flex;
+    justify-content: center;
+    font-size: 3em;
+    font-weight: 800;
+    letter-spacing: .2px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    margin-top: 20px;
+
+}
+
+#spa{
+    /* border: 2px solid; */
+    display: inline-flex;
+    justify-content: space-between;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    width: 60%;
+    color: #002b11;
+    font-weight: 580;
+    margin-left: 270px;
+    
+}
+
+#spa svg{
+   fill: #002b11;
+   color: #38443a;
+}
+
+div input{
+    padding: 10px 20px;
+    height: 40px;
+    width: 48em;
+    border-radius: 50px;
+    background-color: whitesmoke;
+    margin: 0px 6px 0px 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    border-color: light-dark(rgb(118, 118, 118), rgb(133, 133, 133));
+    font-size: 16px;
+    margin-left: 250px;
+    margin-top: 40px;
+    /* border: 2px solid white; */
+}
+
+div input::placeholder{
+    position: absolute;
+    left: 60px;
+    top: 23px;
+    /* border: 2px solid blue; */
+}
+
+#in svg{
+    position: absolute;
+    left: 18em;
+    top: 318px;
+
+}
+
+#in button{
+    background-color: #00eb5b;
+    color: #002b11;
+    font-size: 16px;
+    border-radius: 50px;
+    border: 1px solid #00ab42;
+    padding: 14px 22.5px;
+    position: absolute;
+    right: 290px;
+    top: 19em;
+    font-weight: 550;
+}
+
+
+#sec1{
+    width: 100%;
+    display: flex;
+    list-style: none;
+    height: 44vh;
+    /* border: 2px solid; */
+    margin-left: 2px;
+    padding: 0;
+ 
+}
+
+#sec1 li{
+    flex: 4;
+    /* border: 2px solid red; */
+    justify-content: center;
+    align-content: flex-end;
+}
+
+#sub-sec1{
+    width: 84%;
+    margin-left: 90px;
+    padding: 0;
+}
+
+#sec1 li:nth-child(1){
+    background-image: linear-gradient(to top,rgba(0,0,0,0.6) 0, rgba(0,0,0,0.6) , calc(100% - 210px ),rgba(0,0,0,0) 100%),url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/7d/4b/2d/caption.jpg?w=300&h=-1&s=1);
+    
+    background-position: center center;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    /* margin-left: 20px; */
+    border-radius: 10px;
+}
+
+#sec1 li:nth-child(2){
+    background-image: linear-gradient(to top,rgba(0,0,0,0.6) 0, rgba(0,0,0,0.6) , calc(100% - 210px ),rgba(0,0,0,0) 100%),url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/0e/78/95/caption.jpg?w=800&h=-1&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+#sec1 li:nth-child(3){
+    background-image: linear-gradient(to top,rgba(0,0,0,0.6) 0, rgba(0,0,0,0.6) , calc(100% - 210px ),rgba(0,0,0,0) 100%),url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/7d/4c/8e/caption.jpg?w=300&h=-1&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#sec1 li:nth-child(4){
+    background-image: linear-gradient(to top,rgba(0,0,0,0.6) 0, rgba(0,0,0,0.6) , calc(100% - 210px ),rgba(0,0,0,0) 100%),url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/7d/4c/de/caption.jpg?w=600&h=-1&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    /* overflow: hidden; */
+    height: auto;
+    width: 200px;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+    
+}
+
+#sec2{
+    /* border: 2px solid; */
+    width: 84%;
+    height: 250px;
+    background-color: #f7f7f7;
+    margin-left: 90px;
+    
+}
+
+#sec2 img{
+    border-radius:10px ;
+    transform: rotate(-6deg);
+    margin-top: 21px;
+    margin-left: 25px;
+}
+
+#sub-sec2{
+    position: relative;
+    bottom: 200px;
+    left: 300px;
+    
+}
+
+#sub-sec2 h4{
+    font-size: 20px;
+
+}
+#sub-sec2 p{
+    font-size: 16px;
+}
+
+#sec2 button{
+    padding: 12px 22.5px;
+    border-radius: 50px;
+    position: absolute;
+    top: 69em;
+    left: 80em;
+    background-color: #fff;
+}
+
+#sec3{
+    width: 100%;
+    display: flex;
+    list-style: none;
+    height: 44vh;
+    /* border: 2px solid; */
+    margin-left: 2px;
+    padding: 0;
+ 
+}
+
+#sec3 li{
+    flex: 4;
+    /* border: 2px solid red; */
+    justify-content: center;
+    align-content: flex-end;
+}
+
+#sub-sec3{
+    width: 84%;
+    margin-left: 90px;
+    padding: 0;
+}
+
+#sec3 h4{
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 85em;
+    font-size: 16px;
+    font-family: Arial, Tahoma, Bitstream Vera Sans, sans-serif;
+    color: #002b11;
+}
+
+#sec3 li+li h4{
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 85em;
+    font-size: 16px;
+    font-family: Arial, Tahoma, Bitstream Vera Sans, sans-serif;
+    color: #002b11;
+}
+
+#sub3{
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 88em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub3 svg{
+    fill: #00852f;
+}
+
+#sub31{
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 89.5em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub31 svg{
+    fill: #00852f;
+}
+
+#sub32{
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 90.5em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub32 svg{
+    fill: #00852f;
+}
+
+#sub33{
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 89.5em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub33 svg{
+    fill: #00852f;
+}
+
+#sec3 li:nth-child(1){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/5b/92/4e/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    /* margin-left: 20px; */
+    border-radius: 10px;
+}
+
+#sec3 li:nth-child(2){
+    background-image: linear-gradient(to top,rgba(0,0,0,0.5)),url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1d/ad/4e/6c/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#sec3 li:nth-child(3){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/f0/2d/e7/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#sec3 li:nth-child(4){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/38/7e/3c/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    /* overflow: hidden; */
+    height: auto;
+    width: 200px;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+    
+}
+
+/* sec4 */
+
+#sec4{
+    width: 100%;
+    display: flex;
+    list-style: none;
+    height: 44vh;
+    /* border: 2px solid; */
+    margin-left: 2px;
+    padding: 0;
+ 
+}
+
+#sec4 li{
+    flex: 4;
+    /* border: 2px solid red; */
+    justify-content: center;
+    align-content: flex-end;
+}
+
+#sub-sec4{
+    width: 84%;
+    margin-left: 90px;
+    padding: 0;
+    margin-top: 170px;
+}
+
+#sub-sec4 h4{
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 85em;
+    font-size: 16px;
+    font-family: Arial, Tahoma, Bitstream Vera Sans, sans-serif;
+    color: #002b11;
+}
+
+#h{
+    /* border: 2px solid; */
+    margin-top: 34em;
+    margin-left: 10px;
+    font-size: 18px;
+    line-height: 1.5em;
+}
+#h1{
+    /* border: 2px solid; */
+    margin-top: 34em;
+    margin-left: 10px;
+    line-height: 1.5em;
+}
+#h2{
+    /* border: 2px solid; */
+    margin-top: 34em;
+    margin-left: 10px;
+    line-height: 1.5em;
+}
+#h3{
+    /* border: 2px solid; */
+    margin-top: 34em;
+    margin-left: 10px;
+    line-height: 1.5em;
+}
+
+#sub4 {
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 122.2em;
+    left: 6.8em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub4 svg{
+    fill: #00852f;
+}
+
+#sub41{
+    /* border: 2px solid black; */
+    margin-left: 10px;
+    position: absolute;
+    top: 123.6em;
+    left: 24em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub41 svg{
+    fill: #00852f;
+}
+
+#sub42{
+    /* border: 2px solid black; */
+     margin-left: 10px;
+    position: absolute;
+    top: 123.9em;
+    left: 42em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub42 svg{
+    fill: #00852f;
+
+}
+
+#sub43{
+    /* border: 2px solid black; */
+    margin-left: 10px;
+    position: absolute;
+    top: 122.5em;
+    left: 60em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub43 svg{
+    fill: #00852f;
+}
+
+#sec4 li:nth-child(1){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/22/e8/df/a4/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    
+    /* margin-left: 20px; */
+    border-radius: 10px;
+}
+
+#sec4 li:nth-child(2){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1e/f5/16/92/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#sec4 li:nth-child(3){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/63/5f/0c/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#sec4 li:nth-child(4){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/38/7e/3c/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    /* overflow: hidden; */
+    height: auto;
+    width: 200px;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+    
+}
+
+
+#sec4 button{
+    border-radius: 50px;
+    border: none;
+    background-color: #fff;
+    position: relative;
+    bottom: 238px;
+    left: 220px;
+    padding: 5px 8px;
+}
+
+
+/* sec5 */
+#sec5{
+    width: 100%;
+    display: flex;
+    list-style: none;
+    height: 44vh;
+    /* border: 2px solid; */
+    margin-left: 2px;
+    padding: 0;
+ 
+}
+
+#sec5 li{
+    flex: 4;
+    /* border: 2px solid red; */
+    justify-content: center;
+    align-content: flex-end;
+}
+
+#sub-sec5{
+    width: 84%;
+    margin-left: 90px;
+    padding: 0;
+    margin-top: 170px;
+}
+
+#sub-sec5 h4{
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 85em;
+    font-size: 16px;
+    font-family: Arial, Tahoma, Bitstream Vera Sans, sans-serif;
+    color: #002b11;
+}
+
+#hh{
+    /* border: 2px solid; */
+    margin-top: 69em;
+    margin-left: 10px;
+    font-size: 18px;
+    line-height: 1.5em;
+}
+#hh1{
+    /* border: 2px solid; */
+    margin-top: 69em;
+    margin-left: 10px;
+    line-height: 1.5em;
+}
+#hh2{
+    /* border: 2px solid; */
+    margin-top: 69em;
+    margin-left: 10px;
+    line-height: 1.5em;
+}
+#hh3{
+    /* border: 2px solid; */
+    margin-top: 69em;
+    margin-left: 10px;
+    line-height: 1.5em;
+}
+
+#sub5 {
+    /* border: 2px solid black; */
+    
+    position: absolute;
+    top: 158em;
+    left: 6.8em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub5 svg{
+    fill: #00852f;
+}
+
+#sub51{
+    /* border: 2px solid black; */
+    margin-left: 10px;
+    position: absolute;
+    top: 159em;
+    left: 24em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub51 svg{
+    fill: #00852f;
+}
+
+#sub52{
+    /* border: 2px solid black; */
+     margin-left: 10px;
+    position: absolute;
+    top: 159em;
+    left: 42em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub52 svg{
+    fill: #00852f;
+
+}
+
+#sub53{
+    /* border: 2px solid black; */
+    margin-left: 10px;
+    position: absolute;
+    top: 158em;
+    left: 60em;
+    font-size: 16px;
+    font-family: "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#sub53 svg{
+    fill: #00852f;
+}
+
+#sec5 li:nth-child(1){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/03/0c/13/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    
+    /* margin-left: 20px; */
+    border-radius: 10px;
+}
+
+#sec5 li:nth-child(2){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/9d/19/ed/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#sec5 li:nth-child(3){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/9e/c4/a0/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    overflow: hidden;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#sec5 li:nth-child(4){
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/fc/1c/cd/caption.jpg?w=300&h=300&s=1);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* margin-top: 15px; */
+    /* overflow: hidden; */
+    height: auto;
+    width: 200px;
+    color: #fff;
+    font-size: 28px;
+    margin-left: 20px;
+    border-radius: 10px;
+    
+}
+
+
+#sec5 button{
+    border-radius: 50px;
+    border: none;
+    background-color: #fff;
+    position: relative;
+    bottom: 238px;
+    left: 220px;
+    padding: 5px 8px;
+}
+
+#sec5 img{
+    position: relative;
+    right: 35px;
+}
+
+.sor{
+    position: relative;
+    top: 100px;
+    color: black;
+}
+
+#sec6{
+    /* border: 2px solid; */
+    margin-top: 200px;
+    width: 84%;
+    margin-left: 95px;
+    background-color: #f7f7f7;
+    height: 600px;
+    
+}
+
+#sec-6{
+    position: relative;
+    bottom: 430px;
+    left: 710px;
+    
+}
+
+#sec-6 button{
+    border-radius: 50px;
+    color: #fff;
+    background-color: black;
+    border: none;
+    padding: 15px;
+    margin-left: 110px;
+}
+
+
+#s{
+    text-align: center;
+    margin-right: 800px;
+}
+
+#sec7{
+    margin-top: 30px;
+    height: 530px;
+    width: 83.4em;
+    border: 2px solid;
+    background-color: #002b11;
+    overflow: hidden;
+}
+
+#img1{
+    height: 600px;
+    width: 700px;
+    position: relative;
+    top: -2em;
+    bottom: 50px;
+    left: 34em;
+    overflow: hidden;
+    
+}
+
+
+
+#sec7 h1{
+    color: white;
+    position: absolute;
+    top: 69.4em;
+    right: 900px;
+    font-family: Arial, Tahoma, Bitstream Vera Sans, sans-serif;
+}
+
+#sec7 p{
+    color: white;
+    position: absolute;
+    top: 226em;
+    right: 55.5em;
+    font-family: Arial, Tahoma, Bitstream Vera Sans, sans-serif;
+    font-weight: 700;
+
+}
+
+#sec7 button{
+    padding: 18px 25px;
+    position: absolute;
+    top: 278em;
+    right: 81em;
+    font-family: Arial, Tahoma, Bitstream Vera Sans, sans-serif;
+    background-color: white;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    color: #002b11;
+
+}
+#svg{
+    height: 80px;
+    width: 85px;
+    position: absolute;
+    top: 205em;
+    left: 100px;
+}
+
+#foo{
+   
+    height: 530px;
+    margin-top: 30px;
+    background-color: #f7f7f7;
+    color: #002b11;
+    display: flex;
+    font-family: Arial, Tahoma, Bitstream Vera Sans, sans-serif;
+   
+
+}
+#foo ol{
+    line-height: 25px;
+    font-weight: 500;
+    color: #002b11;
+    margin-top: 60px;
+    font-family: Trip Sans VF,"Trip Sans",arial,sans-serif;
+}
+
+#foo ol li{
+    list-style: none;
+}
+
+#foo1{
+    position: relative;
+    left: 300px;
+    top: 60px;
+}
+
+#foo img{
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    top: 259em;
+    left: 50px;
+}
+
+#de{
+    position: absolute;
+    top: 258.9em;
+    left: 100px ;
+}
+
+#p{
+    position: absolute;
+    top: 265em;
+    left: 50px;
+    color: #38443a;
+}
